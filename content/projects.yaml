@@ -4,6 +4,14 @@
   description: "A sweet, elegant, and slightly mischievous AI partner."
   url: "https://github.com/MilesONerdBot"
   tags: ["ai", "agent", "llm", "deep-learning"]
+- name: "mondf"
+  description: "Small dotfiles manager"
+  url: "https://gitlab.com/MilesONerd/mondf"
+  tags: ["dotfiles", "rust", "manager", "cli"]
+- name: "verify-dependency"
+  description: "Verify third-party dependencies, detect supply-chain risks, and require explicit approval before use."
+  url: "https://gitlab.com/MilesONerd/verify-dependency"
+  tags: ["ai", "skills", "dependency", "verify"]
 - name: "yt-tui"
   description: "A terminal YouTube player: yt-dlp for search, a single long-lived mpv instance for playback, and a ratatui interface."
   url: "https://github.com/MilesONerd/yt-tui"
